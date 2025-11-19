@@ -1,0 +1,13 @@
+.venv
+.pytest_cache
+tests/
+tmp*
+docker
+.git*
+.docker-volumes
+.DS_Store
+buildspec
+.pre-commit-config.yaml
+__pycache__
+*.pyo
+*.pyd
