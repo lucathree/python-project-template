@@ -14,9 +14,9 @@ https://docs.astral.sh/uv/#installation
 ## 프로젝트 세팅
 신규 github 레포지토리 생성시 "Start with a template" 항목의 옵션으로 해당 템플릿 레포지토리를 선택하여 사용하면 됩니다.
 
-uv 패키지 매니저를 사용하기 때문에 로컬에 레포지토리 클론 이후 아래 명령어만 실행하면 됩니다.
-```sh
-uv sync
+이후 로컬에 레포지토리 클론 후 아래 명령어를 실행하세요.
+```bash
+make setup-project
 ```
 
 pre-commit이 세팅되어 있기 때문에 git 커밋 시 ruff를 사용하여 린팅과 포매팅이 이루어집니다. 수동으로 확인을 하려면 ```pre-commit``` 명령어를 직접 실행하면 됩니다.
